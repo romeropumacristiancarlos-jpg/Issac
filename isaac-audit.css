@@ -1,0 +1,88 @@
+/* Responsive and accessible refinements for all six views. */
+[hidden]{display:none!important}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:fixed;left:12px;top:12px;z-index:20;padding:10px 16px;background:#fff;color:#102f51;border:2px solid #102f51;border-radius:10px;transform:translateY(-160%)}
+.skip-link:focus{transform:none}
+:focus-visible{outline:3px solid #216584;outline-offset:3px}
+aside :focus-visible{outline-color:#fff}
+#pageTitle:focus{outline:0}
+header{gap:12px;min-height:90px}
+header .page-heading{display:block;min-width:0;flex:1}
+header h1{display:flex;align-items:center;gap:12px;font-size:clamp(29px,3.4vw,51px);margin:0;line-height:1.06;letter-spacing:-.035em;font-weight:1000}
+.heading-icon{color:#008bbd;display:flex;flex:none}
+.heading-icon svg{width:clamp(31px,4.3vw,64px);height:clamp(31px,4.3vw,64px)}
+#pageSubtitle{margin:3px 0 0;font-size:clamp(12px,1.27vw,19px);line-height:1.24;color:#2a4c6e}
+header .head-actions{display:flex;flex-wrap:wrap;gap:clamp(8px,1vw,16px);justify-content:flex-end}
+header select{max-width:none;min-width:120px;background:#fff}
+.device-note{font-size:12px;margin:6px 0 0 5px;color:#455c76}
+#view>section h2,#view>.two h2,#view>.panel h2{font-weight:950}
+.curriculum{margin-top:12px}
+.curriculum h3{font-size:clamp(18px,1.87vw,29px);font-weight:1000;line-height:1.18;letter-spacing:-.025em;margin:10px 8px 18px}
+.curriculum .subject-hero h2{max-width:51%}
+.curriculum .subject-hero[style*="#ffdfeb"] h2{max-width:62%;font-size:clamp(20px,2.15vw,34px)}
+.curriculum .subject-hero[style*="#ffdfeb"] .cover-illustration{width:62%;right:-5%}
+.lesson[aria-disabled="true"]{cursor:not-allowed}.lesson[aria-disabled="true"]:hover{border-color:transparent}
+.course-meta,.muted{color:#435b75}.eyebrow{font-size:.85rem;text-transform:uppercase;letter-spacing:.055em;color:#24536e;font-weight:900;margin:.15rem 0 .5rem}
+.lesson-copy{font-size:clamp(1.05rem,2vw,1.28rem);line-height:1.55;color:#243c58}
+.tile{min-width:0;width:100%;height:100%}.tile .art{display:grid;width:100%}
+.tilebody{display:flex;flex-direction:column;gap:7px;width:100%;line-height:1.34}
+.tilebody strong{font-size:clamp(15px,1.5vw,23px);font-weight:1000}.tilebody span{color:#3c526d;font-size:clamp(13px,1.1vw,16px)}
+.tilebody b{margin-top:auto;color:#175d74;font-size:.88rem}
+.sectionBanner{margin-top:12px}.sectionBanner h2,.hero h2{font-size:clamp(24px,3.1vw,44px);line-height:1.08;margin:0;font-weight:1000}
+.search-label,.range-label{display:block;font-weight:900;margin-bottom:7px}
+.catalog-controls{padding:5px 0}.catalog-controls input{width:min(100%,30rem)}
+.result-count{margin:2px 0 10px;font-size:.9rem}.empty-state{grid-column:1/-1}
+.settings-options label,#labSteps label{display:flex;align-items:flex-start;gap:8px;padding:8px 0;line-height:1.4}
+.settings-options input,#labSteps input{margin:4px 0 0;flex:none;width:18px;height:18px;accent-color:#166b5c}
+dialog{border:1px solid #d4e2ee;background:#fcfefe;color:#0b2149;width:min(560px,calc(100% - 24px));max-width:100%;max-height:calc(100dvh - 24px);padding:22px;border-radius:24px;overflow:auto}
+#modalTitle{margin:0 36px 10px 0;font-size:clamp(1.35rem,4.8vw,1.8rem);line-height:1.18}
+#modalTitle:focus{outline:0}
+dialog .close{display:grid;place-items:center;width:42px;height:42px;font-size:24px;background:#e9f2f8;color:#0b2149;position:absolute;right:12px;top:12px;padding:0;border-radius:50%}
+dialog .options{display:grid;gap:8px;margin:12px 0}.options .option{margin:0;min-height:46px;text-align:left}
+#lessonFeedback,#labStatus,#labConclusion{color:#244663;font-weight:850}
+#labSteps,#labConclusion:not(:empty){border:1px solid #d5e5ef;background:#eff7fb;border-radius:14px;padding:10px 12px}#labConclusion:not(:empty){margin-top:12px}
+button:disabled{background:#dee7ef;color:#38516a;border-color:#c9d7e3;cursor:not-allowed}
+.model-choices{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.model-result{display:block;font-weight:900;color:#164c67;margin:12px 0}
+.sim-orbit,.sim-shape{display:block;width:min(100%,340px);height:auto;margin:10px auto 15px}
+#modal input[type="range"]{width:100%;padding:0;accent-color:#177869}
+.map-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:12px 0;background:#e9f2f6;padding:7px;border-radius:14px}
+.map-grid span{display:grid;justify-items:center;background:#fff;border-radius:8px;padding:7px 2px;font-size:12px;line-height:1.1;text-align:center}
+.map-grid span.here{background:#ffe68d;outline:2px solid #85651c}.map-grid i{font-style:normal;font-size:24px;margin-bottom:3px}
+.week-chart{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center;margin:10px 0}
+.week-chart li{display:grid;grid-template-rows:1.3em 72px auto;min-width:0;font-size:clamp(10px,1vw,13px);line-height:1.12}
+.week-chart .week-track{height:100%;position:relative;display:block;background:#e6eff4;border-radius:8px;overflow:hidden;margin:0 2px}
+.week-track i{position:absolute;bottom:0;left:0;width:100%;background:#187f71;border-radius:7px 7px 0 0}
+.week-chart li>span:last-child{margin-top:5px}
+.progress-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 20px}
+.progress-list article{min-width:0}.progress-list h3{margin:6px 0 0;font-size:1rem}.progress-list p{margin:3px 0 0}.progress-list .bar{margin-top:6px}
+.toast{max-width:calc(100% - 26px);z-index:6;bottom:16px;right:13px}
+.motion-enabled .cover-illustration{animation:reveal-art .22s ease-out both}
+@keyframes reveal-art{from{opacity:.55;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1150px) and (min-width:851px){
+ header h1{font-size:clamp(26px,3.3vw,38px)}
+ header .head-actions{font-size:.82rem}header .head-actions .avatar{width:36px;height:36px}header .head-actions .avatar svg{width:34px}
+}
+@media(max-width:850px){
+ header{gap:7px;min-height:0}
+ header h1{font-size:26px;gap:7px}
+ header h1 svg{width:29px;height:29px}
+ header .page-heading{flex-basis:100%}
+ header .head-actions{justify-content:flex-start;font-size:12px}
+ header .head-actions .avatar{margin-left:auto}
+ header select{min-width:0;max-width:150px;min-height:34px}
+ #pageSubtitle{font-size:12px}
+ .device-note{font-size:11px;margin:5px 0}
+ .course-steps{padding:5px 0}
+ .course-steps button,nav button{min-height:40px}
+ .curriculum h3{font-size:21px;margin-bottom:12px}
+ .hero{gap:8px}.hero .kid{max-width:37%}
+ .sectionBanner{padding:12px;min-height:112px}.sectionBanner .kid{max-width:37%}.sectionBanner p{font-size:13px;margin:4px 0}
+ .tile .art{height:110px}.tile .art .kid{height:110px}.tilebody{padding:12px}
+ .progress-list{grid-template-columns:1fr}
+ .filters .chip{min-height:40px;padding:6px 10px;font-size:13px}
+}
+@media(max-width:360px){.chip{font-size:13px;padding:6px 8px}.tilebody{padding:10px}.tilebody span{font-size:12px}.grid{gap:10px}.curriculum .subject-hero[style*="#ffdfeb"] h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.motion-enabled .cover-illustration{animation:none}}
+.sectionBanner{background:var(--banner-color,#e2f1ff);isolation:isolate}
+.sectionBanner p,.hero p{color:#2a4c6e}
+.sectionBanner .kid{flex:none}
